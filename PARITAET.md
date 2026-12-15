@@ -2,10 +2,10 @@
 
 Quellen: semper-edv.de (Leistungsumfang, Screenshots, Interfaces, Automatisierungen, Preise, News), Infomappe (IM), Schnell-Einführung (SE), Was ist neu 2024 (WN), Preislisten. Eigene Zählung, ein Punkt = eine Funktion.
 
-**Fortschritt gesamt: 86 %** (125 von 145 Funktionen; teilweise zählt halb)  
-**Fortschritt ohne Funktionen, die Dritte brauchen: 98 %** (125 von 127)
+**Fortschritt gesamt: 87 %** (125.5 von 145 Funktionen; teilweise zählt halb)  
+**Fortschritt ohne Funktionen, die Dritte brauchen: 99 %** (125.5 von 127)
 
-Umgesetzt 125 · teilweise 0 · offen (machbar) 2 · braucht Dritte 18
+Umgesetzt 125 · teilweise 1 · offen (machbar) 1 · braucht Dritte 18
 
 „Braucht Dritte“ = Herstellerzugang (API/Zertifikate), Hardware oder behördliche Zertifizierung. Solche Funktionen lassen sich ohne diese Dritten weder verlässlich bauen noch prüfen.
 
@@ -207,7 +207,7 @@ Umgesetzt 125 · teilweise 0 · offen (machbar) 2 · braucht Dritte 18
 | P01 | Windows 10/11 und Linux, eine native EXE | umgesetzt | HR |
 | P02 | Mehrplatzbetrieb im Netzwerk | offen (machbar) | LU |
 | P03 | Cloud/Terminalserver-Betrieb | braucht Dritte | CL |
-| P04 | Mobile App (Android/iOS) | offen (machbar) | NW |
+| P04 | Mobile App (Android/iOS) | teilweise | NW · Browser-Ansicht für Housekeeping (keine native App) |
 | P05 | Automatische Zimmervergabe nach Regeln | umgesetzt | AU |
 | P06 | Automatische Zahlungserinnerungen | umgesetzt | AU |
 | P07 | Codes/PINs für Türen und Kioske | braucht Dritte | AU |

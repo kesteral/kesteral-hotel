@@ -4,6 +4,7 @@ mod detail;
 mod folio;
 mod help;
 mod mail;
+mod mobile;
 mod prefs;
 mod paths;
 mod reports;
@@ -198,6 +199,9 @@ impl App {
         };
         a.reload();
         prefs::load_colors(&a.db);
+        if a.db.setting("mobile_on").ok().flatten().is_some_and(|v| v == "1") {
+            a.start_mobile();
+        }
         a.tab = a.x.wp.tab();
         a.plan_days = a.x.wp.plan_days;
         if a.needs_setup() {

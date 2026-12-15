@@ -333,6 +333,8 @@ impl Db {
     pub fn open(path: &str) -> Result<Db> {
         let conn = Connection::open(path)?;
         conn.pragma_update(None, "journal_mode", "WAL")?;
+        // Zweite Verbindung (Handy-Ansicht) darf kurz warten statt „database is locked“ zu melden.
+        conn.busy_timeout(std::time::Duration::from_secs(5))?;
         Self::init(conn)
     }
     pub fn open_memory() -> Result<Db> {

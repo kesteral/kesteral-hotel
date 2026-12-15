@@ -138,7 +138,7 @@ S11|Schnittstellen|Buchungsengine caesar|EXT|IF
 P01|Plattform|Windows 10/11 und Linux, eine native EXE|OK|HR
 P02|Plattform|Mehrplatzbetrieb im Netzwerk|TODO|LU
 P03|Plattform|Cloud/Terminalserver-Betrieb|EXT|CL
-P04|Plattform|Mobile App (Android/iOS)|TODO|NW
+P04|Plattform|Mobile App (Android/iOS)|TEIL|NW · Browser-Ansicht für Housekeeping (keine native App)
 P05|Plattform|Automatische Zimmervergabe nach Regeln|OK|AU
 P06|Plattform|Automatische Zahlungserinnerungen|OK|AU
 P07|Plattform|Codes/PINs für Türen und Kioske|EXT|AU

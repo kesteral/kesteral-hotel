@@ -11,12 +11,12 @@ Geschrieben in Rust, läuft auf **Windows 10/11** und Linux, ohne Server, ohne C
 
 ## Installation (Windows)
 
-1. Unter **[Releases](../../releases/latest)** `HoKesteral-Setup-1.0.0.exe` herunterladen und starten.
+1. Unter **[Releases](../../releases/latest)** `HoKesteral-Setup-1.1.0.exe` herunterladen und starten.
 2. Das Setup installiert ohne Administratorrechte nach `%LOCALAPPDATA%\Programs\HoKesteral`, legt einen
    Startmenü-Eintrag (optional auch einen auf dem Desktop) an und lässt sich über „Apps & Features“ deinstallieren.
-3. Ohne Installation geht es auch: `HoKesteral-1.0.0-portable.exe` direkt starten.
+3. Ohne Installation geht es auch: `HoKesteral-1.1.0-portable.exe` direkt starten.
 
-- Stille Installation: `HoKesteral-Setup-1.0.0.exe /S`
+- Stille Installation: `HoKesteral-Setup-1.1.0.exe /S`
 - Updates: einfach das neue Setup ausführen. Die Daten bleiben erhalten, die Datenbank wird automatisch migriert.
 - Es werden keine weiteren Laufzeitbibliotheken benötigt (kein „Visual C++ Redistributable“).
 
@@ -39,6 +39,7 @@ Windows SmartScreen kann beim ersten Start warnen, weil die Datei nicht signiert
 | **Büro** | Übergabebuch, Nachrichten, Termine, Geburtstage, Briefvorlagen (DE/EN), Mailing-Selektion, Marketingaktionen, Tagungsräume und Veranstaltungen |
 | **Buchhaltung** | DATEV-Buchungsstapel (EXTF), E-Rechnung (CII / EN 16931), GoBD-konforme Nummernkreise |
 | **Eigentümer** | Zimmer Eigentümern zuordnen, Abrechnung des Netto-Logis mit Anteil |
+| **Handy-Ansicht** | Housekeeping im Handy-Browser über das WLAN (PIN-geschützt, keine App-Installation) |
 | **Benutzer** | Rollen (Supervisor, Leitung, Rezeption, Housekeeping) mit Rechten und Anmeldung |
 | **Bedienung** | Hell-/Dunkelmodus, Schriftgröße A+/A− (für gute Lesbarkeit), Einstellungen je Arbeitsplatz, Hilfe mit Suche (F1) |
 

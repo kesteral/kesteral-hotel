@@ -15,6 +15,7 @@ pub(crate) struct XState {
     pub pkg_share: String,
     pub camp: Campaign,
     pub owner: Owner,
+    pub mobile: Option<crate::mobile::Server>,
     pub express_open: bool,
     pub express_name: String,
     pub show_company: bool,
@@ -103,6 +104,7 @@ impl XState {
             pkg_share: String::new(),
             camp: Campaign::default(),
             owner: Owner::default(),
+            mobile: None,
             express_open: false,
             express_name: String::new(),
             show_company: false,
@@ -1272,6 +1274,7 @@ impl App {
             section(ui, "E-Mail-Versand (SMTP)", false, |ui| self.smtp_section(ui));
             section(ui, "Dokumente, Farben, Arbeitsplatz", false, |ui| self.prefs_section(ui));
             section(ui, "Eigentümer", false, |ui| self.owners_section(ui));
+            section(ui, "Handy-Ansicht (Housekeeping im WLAN)", false, |ui| self.mobile_section(ui));
         });
     }
 

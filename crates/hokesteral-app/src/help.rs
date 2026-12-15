@@ -24,6 +24,7 @@ const HELP: &[(&str, &str)] = &[
     ("Exporte", "Unter Berichte: DATEV-Buchungsstapel und E-Rechnungen (CII-XML). Zu jeder erzeugten Rechnungs-PDF wird die E-Rechnung im Dokumentordner abgelegt. Beide Formate bitte vor Nutzung mit dem Steuerbüro prüfen."),
     ("Darstellung und Schriftgröße", "Oben rechts: „Hell“/„Dunkel“ schaltet die Darstellung um, „A+“ und „A−“ ändern die Schriftgröße. Die Einstellung gilt für diesen PC und bleibt gespeichert. Weitere Einstellungen unter Stammdaten → Dokumente, Farben, Arbeitsplatz."),
     ("Eigentümer", "Unter Stammdaten → Eigentümer: Eigentümer mit Anteil am Netto-Logis anlegen und Zimmer zuordnen. „Abrechnung (PDF)“ nutzt den unter Berichte eingestellten Zeitraum."),
+    ("Handy-Ansicht", "Unter Stammdaten → Handy-Ansicht einschalten. Housekeeping öffnet die angezeigte Adresse im Handy-Browser (gleiches WLAN), meldet sich mit der PIN an und setzt Zimmer auf sauber, schmutzig, kontrolliert oder gesperrt. Anreisen und Abreisen des Tages sind markiert."),
     ("Tastatur", "F1 Hilfe, F2 Zimmerplan, F3 Gäste, F4 Verfügbarkeit, F6 Reservierungen, Strg+N neue Reservierung."),
 ];
 
