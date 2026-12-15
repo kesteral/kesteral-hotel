@@ -1,0 +1,147 @@
+# ID|Modul|Funktion|Status|Beleg
+# Status: OK umgesetzt, TEIL teilweise, TODO geplant/machbar, EXT braucht Hersteller/Hardware/Zertifizierung, NA kein Produktmerkmal
+R01|Reservierung|Wochenplan mit Statusfarben, Anlegen/Ändern/Ein-/Auschecken im Plan|OK|IM6,SC
+R02|Reservierung|Monatsplan|OK|LU
+R03|Reservierung|Reservierungsliste (F6) mit Suche|OK|IM6
+R04|Reservierung|Reservierung zimmergenau und kategoriebezogen, Überbuchungsschutz|OK|IM2
+R05|Reservierung|Status Option/Definitiv/Storno|OK|SE76
+R06|Reservierung|Weitere Status Tentativ und No-Show|OK|SE76,SE89
+R07|Reservierung|Quick-Edit Gastname im Plan|OK|IM22
+R08|Reservierung|Verschieben im Plan (Drag/Doppelklick)|OK|SE82
+R09|Reservierung|Historie/Protokoll je Reservierung (wer, wann, was)|OK|SE82
+R10|Reservierung|Löschen/Stornieren nach Benutzerrecht|OK|SE82
+R11|Reservierung|Besteller (Firma) plus Gast, 2 Anschriften, Rechnung 2 an Firma|OK|SE79,NW
+R12|Reservierung|Anzeige umschaltbar Firma/Gastname|OK|SC
+R13|Reservierung|Preiscodes (Preis + Arrangement)|OK|SE73
+R14|Reservierung|Preisplaner (bis 10 Preisänderungen im Aufenthalt)|OK|IM23
+R15|Reservierung|Zusatzleistungen je Reservierung einmalig/täglich|OK|IM24
+R16|Reservierung|Marktcode und Herkunftscode (Pflichtfeld konfigurierbar)|OK|SE73
+R17|Reservierung|Reservierungscodes (z. B. Yield)|OK|LU
+R18|Reservierung|Gruppen: anlegen, Status/Bemerkung/Text/Code für alle oder markierte|OK|IM42
+R19|Reservierung|Gruppen: Check-in, Storno, automatische Zimmerzuteilung|OK|IM16
+R20|Reservierung|Kontingente|OK|LU
+R21|Reservierung|Verbindungszimmer und flexible Verknüpfungszimmer|OK|LU
+R22|Reservierung|Check-in-Notiz und Check-out-Notiz (Anzeige bei Checkout/Rechnung)|OK|IM17
+R23|Reservierung|Reminder: ablaufende Optionen, Reservierungskontrolle|OK|IM15
+R24|Reservierung|Expressbuchung (Laufkundschaft)|OK|SE61
+R25|Reservierung|Wochenplansuche und freie Zimmer je Kategorie|OK|SE81
+R26|Reservierung|Verfügbarkeit mit Optionen/Kontingenten, Ereignis- und Kurzinfo-Spalte|OK|SC
+R27|Reservierung|Prozentwert der online angebotenen Zimmer (0-100 %)|OK|IM10
+R28|Reservierung|Warnung Enge/Schwache Tage|OK|NW
+R29|Reservierung|Weitere Statusfarben, Farbkombinationen wählbar|OK|NW
+G01|Adressen|Gästestamm mit Suche|OK|IM35
+G02|Adressen|PLZ/Ort/Bundesland/Vorwahl-Erkennung, lernende Datenbank|OK|LU,SE84
+G03|Adressen|5 Mailingfelder und 5 Individualfelder|OK|LU
+G04|Adressen|Firmen-/Individualpreis in der Adresskartei|OK|LU
+G05|Adressen|Gästehistorie: Besuche und Umsatz|OK|IM35
+G06|Adressen|Familien-/Begleitpersonen, Partnerkartei|OK|LU,SC
+G07|Adressen|Geschützter Datenbereich für sensible Daten|OK|LU
+G08|Adressen|Statusfarben der Adresskarteien|OK|HR
+G09|Adressen|Adressen zusammenführen|OK|LU
+G10|Adressen|Selektives Löschen, Adressleichen entfernen|OK|SE105
+G11|Adressen|Adressexport nach Excel/Word (CSV)|OK|LU
+G12|Adressen|Geburtstagsliste (10 Tage) und Geburtstags-Erinnerung|OK|SC
+G13|Adressen|Terminverwaltung mit minutengenauer Erinnerung|OK|LU
+G14|Adressen|Notizblock/Übergabebuch mit Archiv|OK|SC
+G15|Adressen|Nachrichten für Zimmer/Gäste|OK|SE59
+G16|Adressen|Anreiselisten nach PLZ|OK|NW
+G17|Adressen|Felder für Meldegesetz (Geburtsdatum, Staatsangehörigkeit, Ausweis)|OK|NW
+G18|Adressen|Mailingmodul (20+ Filter, Serienbrief/Liste/Excel/Text)|OK|IF
+G19|Adressen|Mailing-Einwilligung gespeichert und geprüft|OK|NW
+B01|Rechnung|Folio: Buchungen, MwSt-Aufteilung, Storno per Gegenbuchung|OK|IM37
+B02|Rechnung|Rechnungsfenster (3) mit eigenen Rechnungsadressen|OK|LU,IM36
+B03|Rechnung|Express-Rechnungen (unbegrenzte Abschlüsse)|OK|IM36,WN50
+B04|Rechnung|Rechnungsanweisungen (wer zahlt welche Umsätze)|OK|IM19
+B05|Rechnung|Buchungssplittung und Umbuchen zwischen Fenstern/Zimmern|OK|LU,SE100
+B06|Rechnung|Abteilungen, Artikel, Finanzwege; Buchen mit Menge/Preis/Text/Zusatztext|OK|SE96
+B07|Rechnung|Stornobuchung mit Pflicht-Stornogrund|OK|SE96
+B08|Rechnung|Prozentuale Nachlässe, Skonti, Gutschriften|OK|IM38
+B09|Rechnung|Rechnung als PDF|OK|IM39
+B10|Rechnung|Direktversand per E-Mail mit PDF-Anhang|OK|WN46
+B11|Rechnung|Rechnungsarchiv und Rechnungshistorie|OK|LU
+B12|Rechnung|Vollstorno und Vollstorno mit Neubuchung|OK|IM41
+B13|Rechnung|Adress-/Textkorrektur nach Abschluss ohne Storno|OK|WN49
+B14|Rechnung|Netto-Rechnung|OK|NW
+B15|Rechnung|Gruppenrechnung mit Gruppennamen|OK|LU
+B16|Rechnung|Business-Paket (Pauschal in Einzelartikel)|OK|NW
+B17|Rechnung|Mehrere Rechnungslayouts|OK|NW
+B18|Rechnung|Lückenlose Rechnungsnummern|OK|GoBD
+B19|Rechnung|Druckkopien je Finanzweg|OK|SE98
+B20|Rechnung|Fremdwährungen (bis 90) mit Kurs|OK|LU
+B21|Rechnung|PrePay/PreBill: Vorausrechnung ohne Check-in, Fälligkeit, Erinnerung|OK|AU
+B22|Rechnung|Kurtaxe je Person/Nacht|OK|DE
+B23|Rechnung|Beherbergungs-/Kulturförderabgabe in Prozent vom Logis|OK|NW
+B24|Rechnung|E-/X-Rechnung automatisch beim Abschluss (XRechnung-XML)|OK|WN47
+K01|Kasse|Zahlungsarten, Zahlung buchen|OK|SE97
+K02|Kasse|Anzahlung/Deposit|OK|IM25
+K03|Kasse|Debitorenverwaltung, Zahlungserinnerung|OK|LU
+K04|Kasse|Gutscheinverwaltung (Verkauf, Einlösung, Storno)|OK|LU
+K05|Kasse|Kreditkartenverwaltung (nur maskiert, kein PAN)|OK|LU
+K06|Kasse|Kassenbuch mit Kassenbericht, Kasse öffnen/schließen|OK|LU
+K07|Kasse|Passantenverkauf|OK|SE60
+K08|Kasse|Warenbestand, Inventurliste, Mindestmenge-Bericht|OK|LU
+K09|Kasse|TSE-Anbindung (semper Faktura)|EXT|NW
+K10|Kasse|EC-Zahlterminal (ZVT)|EXT|WN51
+K11|Kasse|Hotelomat/Kiosk/Check-in-Terminal|EXT|WN51
+K12|Kasse|Gastronomiekassen Vectron/Hypersoft/Casio/Naramis u. a.|EXT|IF
+T01|Abschluss|Tagesabschluss mit Prüfung offener Punkte|OK|SE85
+T02|Abschluss|No-Show-Behandlung beim Abschluss|OK|SE89
+T03|Abschluss|Vergessener Checkout: um eine Nacht verlängern|OK|SE90
+T04|Abschluss|Automatikstapel vor/nach dem Abschluss (Listen drucken)|OK|SE87
+T05|Abschluss|Datenpflege: Prüfen, Indexieren, Optimieren|OK|SE102
+T06|Abschluss|Geschäftsdatum unabhängig von Uhrzeit|OK|SE86
+T07|Abschluss|Zimmerpreis wird beim Abschluss aufgebucht|OK|SE94
+T08|Abschluss|Tägliches Backup|OK|SE92
+L01|Berichte|Anreisen, Abreisen, In-House, Zimmerbelegung|OK|SC
+L02|Berichte|Kennzahlen Auslastung, ADR, RevPAR|OK|SC
+L03|Berichte|Forecast Tag/Monat|OK|LU
+L04|Berichte|Managerbericht Tag/Monat/Jahr|OK|LU
+L05|Berichte|Jahresvergleich als Balken-/Liniendiagramm|OK|SE118
+L06|Berichte|Markt-/Herkunftsstatistik und Provisionsabrechnung|OK|LU
+L07|Berichte|Umsatzhistorie Firma/Gast/Segment|OK|LU
+L08|Berichte|Bericht Halb-/Vollpension|OK|NW
+L09|Berichte|Favoriten und Druckstapel|OK|SC
+L10|Berichte|Umfangreiche Listenbibliothek (Ziel 40+ Listen; HoRes nennt ca. 200)|OK|LU
+L11|Berichte|HoRes-Manager: Vergleiche Jahr/Monat/Woche/Tag, Business/Wochenende, nur Supervisor|OK|IF
+L12|Berichte|Zimmerhistorie|OK|SE60
+L13|Berichte|Beherbergungsstatistik-Export|OK|DE
+L14|Berichte|Umsatz-/Kassenbericht je Zahlungsart|OK|LU
+H01|Betrieb|Housekeeping-Status je Zimmer|OK|SE60
+H02|Betrieb|Hausdamen-Modul: Reinigungslisten, Zuordnung, Bemerkungen|OK|SE60
+U01|Betrieb|Benutzer, Rollen, Rechte, Anmeldung|OK|SE107
+U02|Betrieb|Einstellungen je Arbeitsplatz, Favoriten|OK|IM26
+U03|Betrieb|Mehrsprachige Dokumente (Bestätigung, Rechnung)|OK|SE108
+U04|Betrieb|Änderungsprotokoll (Audit)|OK|GoBD
+U05|Betrieb|Hilfe/Handbuch mit Suche im Programm|OK|SE60
+U06|Betrieb|Einrichtungsassistent|OK|-
+D01|Datenschutz|Einwilligungsprotokoll (Datum, Zeit, Mitarbeiter, Nachweis)|OK|NW
+D02|Datenschutz|Automatische Löschung von Adressen nach Frist|OK|NW
+D03|Datenschutz|Auskunftsexport eines Gastes|OK|DSGVO
+M01|Meldeschein|Meldeschein-PDF für ausländische Gäste|OK|BMG
+M02|Meldeschein|Digitaler Meldeschein mit Unterschrift im Haus|OK|AU
+M03|Meldeschein|Online-Meldeschein/Online-Check-in über Anbieter (HelloGuest, Alturos)|EXT|WN51
+C01|Korrespondenz|Vorlagen, Bestätigung/Angebot (F7), Historie aller Briefe/Mails|OK|IM21,IM34
+C02|Korrespondenz|Reservierungsbestätigung als PDF|OK|IM34
+C03|Korrespondenz|Dokumentspeicherung (PDFs im Datenordner)|OK|NW
+C04|Korrespondenz|Marketingaktionen planen und verwalten|OK|NW
+S01|Schnittstellen|FIAS/IFC8-Basis (Telefon, Pay-TV, Kassen, Schlüssel) über TCP|EXT|IF
+S02|Schnittstellen|Telefon-Gebührenübernahme herstellerspezifisch|EXT|IF
+S03|Schnittstellen|Pay-TV herstellerspezifisch|EXT|IF
+S04|Schnittstellen|Kartenschließsysteme Häfele/Vingcard/EVVA/Messerschmidt|EXT|IF
+S05|Schnittstellen|Internet MSI/Cisco|EXT|IF
+S06|Schnittstellen|DATEV-Buchungsstapel (Export)|OK|IF
+S07|Schnittstellen|FiBu Addison/UNIX|EXT|IF
+S08|Schnittstellen|Wellness/SPA-Manager|EXT|IF
+S09|Schnittstellen|Channelmanager DIRS21/Hotel NetSolutions/Spider/SiteMinder|EXT|IF
+S10|Schnittstellen|Gästebewertung Customer Alliance|EXT|NW
+S11|Schnittstellen|Buchungsengine caesar|EXT|IF
+P01|Plattform|Windows 10/11 und Linux, eine native EXE|OK|HR
+P02|Plattform|Mehrplatzbetrieb im Netzwerk|TODO|LU
+P03|Plattform|Cloud/Terminalserver-Betrieb|EXT|CL
+P04|Plattform|Mobile App (Android/iOS)|TODO|NW
+P05|Plattform|Automatische Zimmervergabe nach Regeln|OK|AU
+P06|Plattform|Automatische Zahlungserinnerungen|OK|AU
+P07|Plattform|Codes/PINs für Türen und Kioske|EXT|AU
+P08|Plattform|KI-Modul Rate-Shopping|EXT|AU
+P09|Plattform|Tagungsbereich: Konferenzräume, Raumteilung, Tages-/Wochenplan mit Uhrzeiten|OK|SE110
+P10|Plattform|Eigentümerverwaltung|OK|IF

@@ -1,0 +1,11 @@
+[package]
+name = "hokesteral-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rusqlite = { version = "0.44", features = ["bundled", "chrono"] }
+chrono = "0.4"
+thiserror = "2"
+getrandom = "0.4"
+argon2 = "0.6"

@@ -1,0 +1,35 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, windows-2022]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Linux GUI-Abhängigkeiten
+        if: startsWith(matrix.os, 'ubuntu')
+        run: sudo apt-get update && sudo apt-get install -y libwayland-dev libxkbcommon-dev libx11-dev libxcursor-dev libxi-dev libxrandr-dev libgl1-mesa-dev
+      - run: cargo test --workspace
+      - run: cargo build --release -p hokesteral
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hokesteral-${{ matrix.os }}
+          path: |
+            target/release/hokesteral
+            target/release/hokesteral.exe
+          if-no-files-found: ignore
+      - name: Windows-Installer bauen
+        if: startsWith(matrix.os, 'windows')
+        shell: bash
+        run: |
+          HOKESTERAL_EXE="$PWD/target/release/hokesteral.exe" cargo build --release -p hokesteral-setup
+          mkdir -p dist && cp target/release/hokesteral-setup.exe dist/HoKesteral-Setup.exe
+      - uses: actions/upload-artifact@v4
+        if: startsWith(matrix.os, 'windows')
+        with:
+          name: HoKesteral-Setup-${{ matrix.os }}
+          path: dist/HoKesteral-Setup.exe
